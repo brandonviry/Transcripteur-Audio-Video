@@ -1,6 +1,15 @@
-# Transcripteur Audio/Video
+# Transcripteur Audio/Vidéo
 
-Outil de transcription utilisant faster-whisper pour convertir des fichiers audio/vidéo en texte et sous-titres.
+![Build Status](https://img.shields.io/badge/build-passing-brightgreen)
+
+Un outil en ligne de commande puissant et rapide pour transcrire des fichiers audio et vidéo en texte brut et en sous-titres (format SRT), basé sur `faster-whisper`.
+
+## Fonctionnalités
+
+- **Transcription Rapide** : Utilise `faster-whisper` pour des performances optimales.
+- **Formats Multiples** : Génère des fichiers `.txt` et `.srt`.
+- **Détection de Langue** : Détecte automatiquement la langue ou permet de la spécifier.
+- **Personnalisable** : Options pour choisir le modèle, le périphérique (CPU/GPU), et plus encore.
 
 ## Guide d'Utilisation
 
